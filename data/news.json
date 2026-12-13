@@ -1020,5 +1020,80 @@
     ],
     "verification": "Verified — opened Nov 14, 2026.",
     "snippet": "About two-thirds of SFUSD schools have not recovered academically since the pandemic. Willie Brown's share of students meeting standards rose from 16% to 53% as its enrollment and demographics shifted; Everett and Francisco fell 20 and 18 points."
+  },
+  {
+    "id": "news_middle_school_tours_2026",
+    "storyId": "middle_school_tours_2026",
+    "schoolId": "roosevelt",
+    "relatedSchoolIds": [
+      "vis_valley",
+      "everett",
+      "willie_brown",
+      "denman",
+      "francisco",
+      "mlk",
+      "giannini",
+      "aptos",
+      "presidio"
+    ],
+    "schoolName": "Roosevelt, Willie Brown, Denman, Francisco, MLK, Everett & Visitacion Valley (seven-school tour)",
+    "title": "Middle school is when many families pull out of SFUSD. We toured seven to understand why",
+    "publication": "The San Francisco Standard",
+    "date": "December 10, 2026",
+    "isoDate": "2026-12-10",
+    "url": "https://sfstandard.com/2026/12/10/middle-school-many-families-pull-sfusd-toured-seven-understand/",
+    "tags": [
+      "Enrollment",
+      "Test Scores",
+      "Tours"
+    ],
+    "sectorType": "public",
+    "scope": "school",
+    "signals": [
+      {
+        "schoolId": "roosevelt",
+        "sentiment": 1,
+        "strength": 0.5,
+        "note": "Featured example: 78% met the English standard, the most first-choice rankings per seat of any middle school (303 for 170 seats)."
+      },
+      {
+        "schoolId": "willie_brown",
+        "sentiment": 1,
+        "strength": 0.5,
+        "note": "Featured example: 60% met the English standard and 186 first choices for 132 seats; robotics and makerspace highlighted, with a candid note that individual Chromebooks were dropped."
+      },
+      {
+        "schoolId": "denman",
+        "sentiment": 0,
+        "strength": 0.5,
+        "note": "Featured example: 32% met the English standard and 164 first choices for 264 seats; largest campus with the widest special-education range, gym and auditorium under bond renovation."
+      },
+      {
+        "schoolId": "francisco",
+        "sentiment": 0,
+        "strength": 0.5,
+        "note": "Featured example: 36% met the English standard, above Denman and MLK, but drew fewer first choices than either; packed, student-led tour."
+      },
+      {
+        "schoolId": "mlk",
+        "sentiment": 0,
+        "strength": 0.5,
+        "note": "Featured example: 31% met the English standard and one family attended the tour; principal pitched a small, close-knit school. Scored 0 rather than -1 because the article reports it neutrally."
+      },
+      {
+        "schoolId": "everett",
+        "sentiment": -1,
+        "strength": 0.5,
+        "note": "Featured example: last of 13 middle schools in English (17%) and 11% in math; strong facilities, but only two parents attended a tour led without the principal."
+      },
+      {
+        "schoolId": "vis_valley",
+        "sentiment": -1,
+        "strength": 0.5,
+        "note": "Featured example: lowest math rate of any middle school (10%), second-to-last in English (26%), and the fewest first-choice rankings (47); campus described favorably."
+      }
+    ],
+    "verification": "Verified — opened Dec 12, 2026.",
+    "snippet": "The Standard toured seven SFUSD middle schools as the district's sixth-grade class came in 470 students smaller than last year's fifth grade. Family demand largely tracked test scores: Roosevelt and Willie Brown drew the most first choices per seat, while Visitacion Valley and Everett, the two lowest scorers in English, drew the fewest tour visitors."
   }
 ]
