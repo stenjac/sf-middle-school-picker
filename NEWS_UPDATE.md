@@ -37,6 +37,22 @@ cbsnews.com/sanfrancisco, jweekly.com, edsource.org, sfbayview.com.
 Also run a few broad sweeps per run: "SFUSD middle school", "San Francisco
 K-8", "San Francisco private school", "San Francisco charter school".
 
+**Check the newest headlines directly (search indexes lag by days).** Web
+search often misses articles from the last few days, so on every run also
+open these pages (WebFetch) and screen every headline dated inside the search
+window:
+- Mission Local education archive: https://missionlocal.org/category/hall-pass/
+- KQED SFUSD tag: https://www.kqed.org/news/tag/sfusd (the listing shows
+  month and day only; confirm the year on the article itself)
+- The San Francisco Standard: there is no confirmed section URL yet. Run an
+  `allowed_domains: ["sfstandard.com"]` search for "SFUSD" and for "school"
+  and look for URLs dated inside the window (their URLs contain
+  `/YYYY/MM/DD/`). If you find a working education or `school-wars` topic page,
+  use it and propose adding its URL here in the PR body.
+
+Treat every headline found this way as a candidate and verify it under
+section 4 like any other.
+
 Known limits:
 - **sfchronicle.com blocks automated reading.** Only add a Chronicle article if
   its school and date can be confirmed from a non-paywalled source; otherwise
