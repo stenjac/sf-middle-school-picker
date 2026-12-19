@@ -1095,5 +1095,58 @@
     ],
     "verification": "Verified — opened Dec 12, 2026.",
     "snippet": "The Standard toured seven SFUSD middle schools as the district's sixth-grade class came in 470 students smaller than last year's fifth grade. Family demand largely tracked test scores: Roosevelt and Willie Brown drew the most first choices per seat, while Visitacion Valley and Everett, the two lowest scorers in English, drew the fewest tour visitors."
+  },
+  {
+    "id": "news_paul_revere_mandarin_2026",
+    "storyId": "mandarin_tk8_school",
+    "schoolId": "paul_revere",
+    "relatedSchoolIds": [
+      "paul_revere"
+    ],
+    "schoolName": "Paul Revere PreK-8 School",
+    "title": "‘We’re being evicted’: Protests erupt at school chosen to host Mandarin immersion program",
+    "publication": "The San Francisco Standard",
+    "date": "December 17, 2026",
+    "isoDate": "2026-12-17",
+    "url": "https://sfstandard.com/2026/12/17/paul-revere-chosen-for-mandarin-immersion-school/",
+    "tags": [
+      "Language Immersion",
+      "New School",
+      "Enrollment"
+    ],
+    "sectorType": "public",
+    "scope": "school",
+    "signals": [
+      {
+        "schoolId": "paul_revere",
+        "sentiment": 0,
+        "strength": 1,
+        "note": "The school is affected by a district siting decision, not its own conduct or results; scored 0 because the coverage is about the district's choice and the community's opposition."
+      }
+    ],
+    "relatedCoverage": [
+      {
+        "publication": "KQED",
+        "date": "Dec 17, 2026",
+        "url": "https://www.kqed.org/news/12114631/mandarin-immersion-site-selected-over-frustrations-from-parents-about-school-closure"
+      },
+      {
+        "publication": "NBC Bay Area",
+        "date": "Dec 17, 2026",
+        "url": "https://www.nbcbayarea.com/news/local/san-francisco-students-protest-mandarin-immersion/4192702/"
+      },
+      {
+        "publication": "ABC7 News",
+        "date": "Dec 18, 2026",
+        "url": "https://abc7news.com/post/students-parents-rally-plans-turn-san-franciscos-paul-revere-school-mandarin-immersion-campus/20173146/"
+      },
+      {
+        "publication": "The San Francisco Standard",
+        "date": "Dec 11, 2026",
+        "url": "https://sfstandard.com/2026/12/11/sf-parents-want-mandarin-immersion-school-nobody-wants-give-their-campus/"
+      }
+    ],
+    "verification": "Verified — opened Dec 19, 2026. KQED, NBC Bay Area and ABC7 coverage of the same Dec 17 announcement and protest, plus the Standard's Dec 11 shortlist story, merged in as related coverage.",
+    "snippet": "SFUSD chose Paul Revere in Bernal Heights (499 students this year) as the permanent home of its new TK-8 Mandarin immersion school, which opens at the Mission Education Center next fall and moves to Paul Revere for 2028-29; the Board of Education is expected to ratify the choice in February. Students, staff and the principal protested on Dec. 17; the district says current students can finish eighth grade at Paul Revere."
   }
 ]
